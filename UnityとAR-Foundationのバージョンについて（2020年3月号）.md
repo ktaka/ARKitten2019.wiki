@@ -11,7 +11,7 @@
 
 同様にして関連するパッケージも以下のバージョンに更新します。
 
-1. AR Subsystemsを3.0.0に
+1. AR Subsystemsを3.0.0に（AR Foundationの更新時に自動で更新されるはずです）
 1. ARCore XR Pluginを3.0.1に
 1. ARKit XR Pluginを3.0.1に
 
