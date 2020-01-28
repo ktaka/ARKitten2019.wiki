@@ -5,8 +5,7 @@
 ## AR Foundationのバージョン更新方法
 
 1. UnityのWindowメニューからPackage Managerを選択する
-1. Packagesダイアログの一覧でAR Foundationの三角形アイコンを押す
-1. インストールされていないバージョンの一覧が出るので3.0.1を選択する（3.0.1が一覧にない場合は［See all versions］の部分を押すと出てきます）
+1. Packagesダイアログの一覧でAR Foundationを選択する
 1. 右下の［Update to 3.0.1］を押す
 
 同様にして関連するパッケージも以下のバージョンに更新します。
